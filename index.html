@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三日運動挑戰行程</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --cycling: #e67e22;
+            --swimming: #2980b9;
+            --hiking: #27ae60;
+        }
+        body { font-family: "Microsoft JhengHei", sans-serif; margin: 0; background: #f4f7f6; color: #333; }
+        header { background: #2c3e50; color: white; text-align: center; padding: 50px 20px; }
+        .container { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+        .day-box { background: white; border-radius: 12px; padding: 25px; margin-bottom: 25px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-top: 8px solid #ddd; }
+        .day-box.cycling { border-top-color: var(--cycling); }
+        .day-box.swimming { border-top-color: var(--swimming); }
+        .day-box.hiking { border-top-color: var(--hiking); }
+        h2 { margin-top: 0; color: #2c3e50; }
+        .label { display: inline-block; padding: 4px 12px; border-radius: 4px; color: white; font-weight: bold; margin-bottom: 10px; }
+        .cycling .label { background: var(--cycling); }
+        .swimming .label { background: var(--swimming); }
+        .hiking .label { background: var(--hiking); }
+        .schedule { background: #f9f9f9; padding: 15px; border-radius: 8px; border-left: 4px solid #eee; margin-top: 15px; }
+        ul { padding-left: 20px; margin: 0; }
+        li { margin-bottom: 8px; }
+        footer { text-align: center; padding: 30px; color: #888; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>三日運動挑戰計畫</h1>
+    <p>第一天：騎車 | 第二天：游泳 | 第三天：爬山</p>
+</header>
+
+<div class="container">
+    <div class="day-box cycling">
+        <span class="label">第一天</span>
+        <h2>🚴 破風前行：單車挑戰</h2>
+        <div class="schedule">
+            <strong>活動時間表：</strong>
+            <ul>
+                <li>（請在此輸入您的時間表，例如：08:00 集合出發）</li>
+                <li>...待補充</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="day-box swimming">
+        <span class="label">第二天</span>
+        <h2>🏊 悠游自在：水域鍛鍊</h2>
+        <div class="schedule">
+            <strong>活動時間表：</strong>
+            <ul>
+                <li>（請在此輸入您的時間表，例如：09:00 泳池集合）</li>
+                <li>...待補充</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="day-box hiking">
+        <span class="label">第三天</span>
+        <h2>🥾 巔峰對決：山岳遠足</h2>
+        <div class="schedule">
+            <strong>活動時間表：</strong>
+            <ul>
+                <li>（請在此輸入您的時間表，例如：07:00 登山口集合）</li>
+                <li>...待補充</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 活動行程網頁
+</footer>
+
+</body>
+</html>
